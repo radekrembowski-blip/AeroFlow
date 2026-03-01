@@ -1,0 +1,5 @@
+{
+  "name": "AeroStream: Virtual Wind Tunnel",
+  "description": "A professional-grade airfoil simulator featuring NACA and KF-step profiles with real-time smoke streamline visualization and lift analysis.",
+  "requestFramePermissions": []
+}
